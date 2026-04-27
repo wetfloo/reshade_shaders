@@ -1,0 +1,132 @@
+[submodule "Ann-ReShade"]
+	path = Ann-ReShade
+	url = https://github.com/AnastasiaGals/Ann-ReShade
+[submodule "AstrayFX"]
+	path = AstrayFX
+	url = https://github.com/BlueSkyDefender/AstrayFX
+[submodule "as-stagefx"]
+	path = as-stagefx
+	url = https://github.com/LeonAquitaine/as-stagefx
+[submodule "BB Shaders"]
+	path = BB Shaders
+	url = https://github.com/BarbatosBachiko/Reshade-Shaders
+[submodule "BX-Shade"]
+	path = BX-Shade
+	url = https://github.com/liuxd17thu/BX-Shade
+[submodule "CobraFX"]
+	path = CobraFX
+	url = https://github.com/LordKobra/CobraFX
+[submodule "CorgiFX"]
+	path = CorgiFX
+	url = https://github.com/originalnicodr/CorgiFX
+[submodule "crt-royale-reshade"]
+	path = crt-royale-reshade
+	url = https://github.com/akgunter/crt-royale-reshade
+[submodule "CShade"]
+	path = CShade
+	url = https://github.com/papadanku/CShade
+[submodule "Depth3D"]
+	path = Depth3D
+	url = https://github.com/BlueSkyDefender/Depth3D
+[submodule "dh-reshade-shaders"]
+	path = dh-reshade-shaders
+	url = https://github.com/AlucardDH/dh-reshade-shaders
+[submodule "FGFX"]
+	path = FGFX
+	url = https://github.com/AlexTuduran/FGFX
+[submodule "fubax-shaders"]
+	path = fubax-shaders
+	url = https://github.com/Fubaxiusz/fubax-shaders
+[submodule "Garamonds ReShade Shaders"]
+	path = Garamonds ReShade Shaders
+	url = https://github.com/garamond13/ReShade-shaders
+[submodule "Glamarye Fast Effects"]
+	path = Glamarye Fast Effects
+	url = https://github.com/rj200/Glamarye_Fast_Effects_for_ReShade
+[submodule "iMMERSE"]
+	path = iMMERSE
+	url = https://github.com/martymcmodding/iMMERSE
+[submodule "Insane-Shaders"]
+	path = Insane-Shaders
+	url = https://github.com/LordOfLunacy/Insane-Shaders
+[submodule "METEOR"]
+	path = METEOR
+	url = https://github.com/martymcmodding/METEOR
+[submodule "MLUT"]
+	path = MLUT
+	url = https://github.com/TheGordinho/MLUT
+[submodule "NiceGuy-Shaders"]
+	path = NiceGuy-Shaders
+	url = https://github.com/mj-ehsan/NiceGuy-Shaders
+[submodule "OtisFX"]
+	path = OtisFX
+	url = https://github.com/FransBouma/OtisFX
+[submodule "Pirate-Shaders"]
+	path = Pirate-Shaders
+	url = https://github.com/Heathen/Pirate-Shaders
+[submodule "potatoFX"]
+	path = potatoFX
+	url = https://github.com/GimleLarpes/potatoFX
+[submodule "prod80-ReShade-Repository"]
+	path = prod80-ReShade-Repository
+	url = https://github.com/prod80/prod80-ReShade-Repository
+[submodule "Ptho-FX"]
+	path = Ptho-FX
+	url = https://github.com/PthoEastCoast/Ptho-FX
+[submodule "PumboAutoHDR"]
+	path = PumboAutoHDR
+	url = https://github.com/Filoppi/PumboAutoHDR
+[submodule "QuarkFX"]
+	path = QuarkFX
+	url = https://github.com/Zenteon/QuarkFX
+[submodule "qUINT"]
+	path = qUINT
+	url = https://github.com/martymcmodding/qUINT
+[submodule "ReShade_HDR_shaders"]
+	path = ReShade_HDR_shaders
+	url = https://github.com/EndlesslyFlowering/ReShade_HDR_shaders
+[submodule "reshade-shaders"]
+	path = reshade-shaders
+	url = https://github.com/crosire/reshade-shaders
+[submodule "reshade-shaders (Daodan)"]
+	path = reshade-shaders (Daodan)
+	url = https://github.com/Daodan317081/reshade-shaders
+[submodule "ReshadeSimpleHDRShaders"]
+	path = ReshadeSimpleHDRShaders
+	url = https://github.com/MaxG2D/ReshadeSimpleHDRShaders
+[submodule "ReshadeTFAA"]
+	path = ReshadeTFAA
+	url = https://github.com/JakobPCoder/ReshadeTFAA
+[submodule "RSRetroArch"]
+	path = RSRetroArch
+	url = https://github.com/Matsilagi/RSRetroArch
+[submodule "SHADERDECK"]
+	path = SHADERDECK
+	url = https://github.com/IAmTreyM/SHADERDECK
+[submodule "Shaders (brussell1)"]
+	path = Shaders (brussell1)
+	url = https://github.com/brussell1/Shaders
+[submodule "smolbbsoopshaders"]
+	path = smolbbsoopshaders
+	url = https://github.com/smolbbsoop/smolbbsoopshaders
+[submodule "SweetFX"]
+	path = SweetFX
+	url = https://github.com/CeeJayDK/SweetFX
+[submodule "The Anagrama collection"]
+	path = The Anagrama collection
+	url = https://github.com/nullfrctl/reshade-shaders
+[submodule "UjelFX-ReShade-Effect-Pack-by-BFB"]
+	path = UjelFX-ReShade-Effect-Pack-by-BFB
+	url = https://github.com/yplebedev/UjelFX-ReShade-Effect-Pack-by-BFB
+[submodule "vort_Shaders"]
+	path = vort_Shaders
+	url = https://github.com/vortigern11/vort_Shaders
+[submodule "VRToolkit"]
+	path = VRToolkit
+	url = https://github.com/retroluxfilm/reshade-vrtoolkit
+[submodule "Warp-FX"]
+	path = Warp-FX
+	url = https://github.com/Radegast-FFXIV/reshade-shaders
+[submodule "ZN_FX"]
+	path = ZN_FX
+	url = https://github.com/Zenteon/ZN_FX
