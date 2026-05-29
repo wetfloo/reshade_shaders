@@ -1,7 +1,7 @@
 ## About
 
 This is a list of shader repositories compiled from
-[PCGW](www.pcgamingwiki.com/wiki/ReShade#List_of_known_shader_repositories).
+[PCGW](https://pcgamingwiki.com/wiki/ReShade#List_of_known_shader_repositories).
 Obviously, I own none of these.
 
 ## Installation
